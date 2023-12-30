@@ -1,0 +1,1 @@
+Welcome to the ScriptedHand wiki! Here you can learn how to create Lua scripts for this mod.
