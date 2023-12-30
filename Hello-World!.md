@@ -4,7 +4,7 @@ Here's how to set this up:
 1. Navigate to the directory where ScriptedHand is stored
 2. Create a new folder called "Lua"
 3. Inside that folder, create a new file called `helloworld.lua`
-4. Open that file in a code editor of your choice (Notepad or whatever your default text editor is will work just fine for this)
+4. Open that file in a code editor of your choice (However, Notepad or whatever your default text editor is will work just fine for this)
 
 Now, in your code editor, add this:
 ```lua
