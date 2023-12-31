@@ -1,7 +1,7 @@
 Let's write a simple "Hello, World!" program to start with ScriptedHand.
 
 Here's how to set this up:
-1. Navigate to the directory where ScriptedHand is stored
+1. Navigate to ScriptedHand's mod directory
 2. Create a new folder called "Lua"
 
 > Note: the folder ***MUST*** be called `Lua` exactly, not `lua`, `LUA`, `LUa`, etc.
